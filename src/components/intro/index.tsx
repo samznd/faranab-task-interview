@@ -3,7 +3,7 @@ import { Badge } from '../shared/ui/badge';
 import { Button } from '../shared/ui/button';
 export const Intro = () => {
   return (
-    <div className='w-full relative h-[600px] lg:h-[800px] rounded-2xl overflow-hidden'>
+    <section className='w-full relative h-[600px] lg:h-[800px] rounded-2xl overflow-hidden'>
       <div className='absolute top-6 left-6 lg:top-12 lg:left-12 z-10 space-y-11 max-w-sm'>
         <Badge className='bg-orange !text-bright-gray'>
           New
@@ -14,7 +14,7 @@ export const Intro = () => {
         <p className='text-base !text-bright-gray opacity-80 max-w-3/5'>
           Intelligent algorithms match you with ideal properties based on preferences.
         </p>
-        <Button variant='secondary'>
+        <Button variant='light'>
           Open
         </Button>
       </div>
@@ -27,6 +27,6 @@ export const Intro = () => {
         quality={100}
         sizes='100vw'
       />
-    </div>
+    </section>
   );
 };

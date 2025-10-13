@@ -11,10 +11,11 @@ type IButton = React.ButtonHTMLAttributes<HTMLButtonElement> & {
   classNameIcon?: string;
 };
 const baseStyles =
-  'py-3 px-4 h-12 rounded-[10px] text-base font-medium transition focus:outline-none flex items-center gap-4 justify-center cursor-pointer disabled:opacity-50 disabled:cursor-default disabled:bg-gray-title';
+  'py-3 px-6 h-12 rounded-[10px] text-base font-medium transition focus:outline-none flex items-center gap-6 justify-center cursor-pointer disabled:opacity-50 disabled:cursor-default disabled:bg-gray-title';
 const variants = {
-  primary: 'bg-primary dark:bg-white dark:text-primary hover:bg-primary/90 dark:hover:bg-white/80 text-white',
-  secondary: 'border bg-white border-primary ',
+  primary: 'bg-primary hover:bg-primary/90 !text-white',
+  secondary: 'bg-secondary hover:bg-secondary/90 !text-white',
+  light: 'border bg-white border-primary ',
 };
 export type VariantButton = keyof typeof variants;
 
@@ -50,6 +51,7 @@ export const Button = ({
             <ArrowRight
               className={cn(
                 'rtl:rotate-180 w-4 h-4',
+                variant === 'primary' || variant === 'secondary' && '[&>path]:stroke-white',
                 classNameIcon
               )}
             />

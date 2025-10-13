@@ -390,13 +390,14 @@
   --color-secondary: #3A4FEE;
   --color-anti-flash: #F2F2F2;
   --color-orange: #E19042;
-  --color-bright-gray: #EAEAEA
+  --color-bright-gray: #EAEAEA;
+  --color-dark-gray: #909090;
 }
 
 body {
   font-family: 'Sequel Sans', sans-serif;
 }
 
-p, span, h1, h2, h3, h4, h5, h6 {
+p, h1, h2, h3, h4, h5, h6 {
   color: var(--color-primary);
 }
