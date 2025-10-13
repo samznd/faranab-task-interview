@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
+    "svgr": "npx @svgr/cli --out-dir src/components/icons -- src/assets/icons/",
     "start": "next start",
     "lint": "eslint"
   },
