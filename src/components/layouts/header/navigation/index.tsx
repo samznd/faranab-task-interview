@@ -20,7 +20,7 @@ export const NavigationMenu = () => {
   };
 
   return (
-    <div className='hidden lg:flex order-2 lg:order-1 justify-between items-center gap-9'>
+    <div className='hidden lg:flex order-2 lg:order-1 justify-between items-center gap-2.5'>
       {navigationMenuItems.map((item) => { 
         return (
         <Dropdown 

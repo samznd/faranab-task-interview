@@ -1,11 +1,14 @@
 import { NavigationMenu } from './navigation';
-import { Logo, Earth, Search, Hamburger } from '@/components/icons';
+import { Earth, Search, Hamburger } from '@/components/icons';
+import Image from 'next/image';
 
 export const Header = () => {
   return (
-    <header className='w-full h-24 z-50 px-7 flex justify-between items-center border-b border-light-gray dark:border-dark-gray'>
-      <div className='flex items-center gap-4'>
-        <Logo />
+    <header className='w-full flex justify-between items-center'>
+      <div className='flex items-center gap-11'>
+        <div className='relative h-12 w-42'>
+          <Image src='/images/logo.png' alt='Logo' fill className='object-contain' />
+        </div>
         <NavigationMenu />
       </div>
       <div className='flex items-center gap-4'>

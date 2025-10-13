@@ -1,7 +1,6 @@
 'use client';
 import { ReactNode } from 'react';
-import clsx from 'clsx';
-
+import { cn } from '@/shared/lib/utils';
 import { ArrowRight } from '@/components/icons';
 
 type IButton = React.ButtonHTMLAttributes<HTMLButtonElement> & {
@@ -12,19 +11,10 @@ type IButton = React.ButtonHTMLAttributes<HTMLButtonElement> & {
   classNameIcon?: string;
 };
 const baseStyles =
-  'py-2 px-6 h-[56px] rounded-2xl text-base font-medium transition focus:outline-none flex items-center gap-2 justify-center cursor-pointer disabled:opacity-50 disabled:cursor-default disabled:bg-gray-title';
+  'py-3 px-4 h-12 rounded-[10px] text-base font-medium transition focus:outline-none flex items-center gap-4 justify-center cursor-pointer disabled:opacity-50 disabled:cursor-default disabled:bg-gray-title';
 const variants = {
   primary: 'bg-primary dark:bg-white dark:text-primary hover:bg-primary/90 dark:hover:bg-white/80 text-white',
   secondary: 'border bg-white border-primary ',
-  dark: 'text-white bg-charleston-green',
-  outline: 'border border-primary !text-primary dark:border-dark-gray',
-  google: 'border border-light-gray dark:border-dark-gray flex-row-reverse',
-  transparent: ' bg-transparent',
-  success: 'bg-green text-white',
-  warning: 'bg-sandstorm  *:stroke-primary',
-  blue: 'bg-blue text-white',
-  danger: 'bg-danger text-white',
-  sandstorm: 'bg-sandstorm text-primary',
 };
 export type VariantButton = keyof typeof variants;
 
@@ -41,7 +31,7 @@ export const Button = ({
 }: IButton) => {
   return (
     <button
-      className={clsx(baseStyles, variants[variant] as string, className)}
+      className={cn(baseStyles, variants[variant] as string, className)}
       disabled={disabled || isLoading}
       {...props}
     >
@@ -58,11 +48,8 @@ export const Button = ({
             icon
           ) : (
             <ArrowRight
-              className={clsx(
-                variant === 'outline' && '[&>path]:fill-primary',
-                variant === 'sandstorm' && '[&>path]:fill-primary',
-                variant === 'success' ? '[&>path]:fill-white': 'dark:[&>path]:fill-primary',
-                'rtl:rotate-180',
+              className={cn(
+                'rtl:rotate-180 w-4 h-4',
                 classNameIcon
               )}
             />

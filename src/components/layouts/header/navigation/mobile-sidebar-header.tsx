@@ -1,5 +1,5 @@
 import clsx from 'clsx';
-import { Cross } from '@/components/icons';
+// import { Cross } from '@/components/icons';
 
 interface IMobileSidebarHeaderProps {
   onClose: () => void;
@@ -21,7 +21,7 @@ export const MobileSidebarHeader = ({ onClose }: IMobileSidebarHeaderProps) => {
           'transition-colors duration-150'
         )}
       >
-        <Cross className='w-5 h-5 dark:[&>path]:fill-white' />
+        {/* <Cross className='w-5 h-5 dark:[&>path]:fill-white' /> */}
       </button>
     </div>
   );

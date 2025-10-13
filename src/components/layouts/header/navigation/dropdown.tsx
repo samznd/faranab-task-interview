@@ -1,9 +1,8 @@
 'use client';
 import { useRef, useEffect } from 'react';
-import Link from 'next/link';
 import { INavigationMenuItem } from '@/shared/constants/navigation-menu';
 import { cn } from '@/shared/lib/utils';
-import { usePathname } from 'next/navigation';
+import { Link, usePathname } from '@/i18n/navigation';
 
 interface IDropdownProps {
   item: INavigationMenuItem;
@@ -46,8 +45,8 @@ export const Dropdown = ({
       <Link
         href={item.link}
         className={cn(
-          'relative text-base font-medium hover:bg-secondary px-4 py-3',
-          pathname === item.link ? 'bg-secondary' : 'bg-anti-flash'
+          'relative text-sm font-medium hover:bg-secondary transition-colors duration-300 hover:text-white px-4 py-2 rounded-[10px] cursor-pointer',
+          pathname === item.link ? 'bg-secondary text-white' : 'bg-anti-flash'
         )}
       >
         {t(item.title)}
