@@ -6,10 +6,10 @@ export const HeroSection = () => {
     <section className='px-5 w-full relative flex flex-col lg:flex-row items-center justify-between max-w-7xl mx-auto'>
       <div className='flex flex-col items-start justify-center space-y-6 w-3/5'>
         <CompanyLogo />
-        <h1 className='text-3xl sm:text-4xl md:text-5xl lg:text-7xl leading-tight text-bright-gray drop-shadow'>
+        <h3 className='text-3xl sm:text-4xl md:text-5xl lg:text-7xl leading-tight text-bright-gray drop-shadow'>
           Construction <br />
           services for anyone.
-        </h1>
+        </h3>
         <Button variant='secondary'>Discover More</Button>
         <p className='text-base font-light !text-dark-gray max-w-3xl mt-6'>
           This refreshed content emphasizes speed, reliability, and global

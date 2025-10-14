@@ -2,5 +2,8 @@ export { default as ArrowRight } from "./ArrowRight";
 export { default as CompanyLogo } from "./CompanyLogo";
 export { default as Earth } from "./Earth";
 export { default as Hamburger } from "./Hamburger";
+export { default as Messages } from "./Messages";
+export { default as Minus } from "./Minus";
 export { default as Play } from "./Play";
+export { default as Plus } from "./Plus";
 export { default as Search } from "./Search";

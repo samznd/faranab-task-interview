@@ -27,33 +27,9 @@
 
 @font-face {
   font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-light-obl-body.otf') format('opentype');
+  src: url('/fonts/sequel-sans/sequel-sans-book-disp.otf') format('opentype');
   font-weight: 300;
   font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-light-obl-disp.otf') format('opentype');
-  font-weight: 300;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-light-obl-head.otf') format('opentype');
-  font-weight: 300;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-book-body.otf') format('opentype');
-  font-weight: 400;
-  font-style: normal;
   font-display: swap;
 }
 
@@ -67,87 +43,14 @@
 
 @font-face {
   font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-book-head.otf') format('opentype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-book-obl-body.otf') format('opentype');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-book-obl-disp.otf') format('opentype');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-book-obl-head.otf') format('opentype');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-roman-body.otf') format('opentype');
+  src: url('/fonts/sequel-sans/sequel-sans-book-disp.otf') format('opentype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
-
 @font-face {
   font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-roman-disp.otf') format('opentype');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-roman-head.otf') format('opentype');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-oblique-body.otf') format('opentype');
-  font-weight: 500;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-oblique-disp.otf') format('opentype');
-  font-weight: 500;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-oblique-head.otf') format('opentype');
-  font-weight: 500;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-medium-body.otf') format('opentype');
+  src: url('/fonts/sequel-sans/sequel-sans-book-disp.otf') format('opentype');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -155,47 +58,7 @@
 
 @font-face {
   font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-medium-disp.otf') format('opentype');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-medium-head.otf') format('opentype');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-medium-obl-body.otf') format('opentype');
-  font-weight: 600;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-medium-obl-disp.otf') format('opentype');
-  font-weight: 600;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-medium-obl-head.otf') format('opentype');
-  font-weight: 600;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-semi-bold-body.otf') format('opentype');
+  src: url('/fonts/sequel-sans/sequel-sans-book-disp.otf') format('opentype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -203,185 +66,9 @@
 
 @font-face {
   font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-semi-bold-disp.otf') format('opentype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-semi-bold-head.otf') format('opentype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-semi-bold-obl-body.otf') format('opentype');
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-semi-bold-obl-disp.otf') format('opentype');
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-semi-bold-obl-head.otf') format('opentype');
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-bold-body.otf') format('opentype');
+  src: url('/fonts/sequel-sans/sequel-sans-book-disp.otf') format('opentype');
   font-weight: 800;
   font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-bold-disp.otf') format('opentype');
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-bold-head.otf') format('opentype');
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-bold-obl-body.otf') format('opentype');
-  font-weight: 800;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-bold-obl-disp.otf') format('opentype');
-  font-weight: 800;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-bold-obl-head.otf') format('opentype');
-  font-weight: 800;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-heavy-body.otf') format('opentype');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-heavy-disp.otf') format('opentype');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-heavy-head.otf') format('opentype');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-heavy-obl-body.otf') format('opentype');
-  font-weight: 900;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-heavy-obl-disp.otf') format('opentype');
-  font-weight: 900;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-heavy-obl-head.otf') format('opentype');
-  font-weight: 900;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-black-body.otf') format('opentype');
-  font-weight: 950;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-black-disp.otf') format('opentype');
-  font-weight: 950;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-black-head.otf') format('opentype');
-  font-weight: 950;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-black-obl-body.otf') format('opentype');
-  font-weight: 950;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-black-obl-disp.otf') format('opentype');
-  font-weight: 950;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Sequel Sans';
-  src: url('/fonts/sequel-sans/sequel-sans-black-obl-head.otf') format('opentype');
-  font-weight: 950;
-  font-style: italic;
   font-display: swap;
 }
 
