@@ -7,7 +7,7 @@ import {
   useAnimationLoop 
 } from './hooks';
 import { OurPartnerItemComponent } from './item';
-import { FadeEffects } from './FadeEffects';
+import { FadeEffects } from './fade-effects';
 
 export interface OurPartnersProps {
   logos: OurPartnerItem[];
