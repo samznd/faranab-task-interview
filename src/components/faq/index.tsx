@@ -1,6 +1,5 @@
 'use client';
 import { useMemo, useState } from "react";
-import { ArrowRight } from "@/components/icons";
 import { faqItems } from "@/constants/faq";
 import { FaqItemRow } from "./item";
 import { Button } from "../shared/ui/button";
