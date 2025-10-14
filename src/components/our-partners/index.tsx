@@ -53,9 +53,6 @@ export const OurPartners = (
     const { seqWidth, copyCount } = useLogoLoopDimensions(
       containerRef,
       seqRef,
-      logos,
-      gap,
-      logoHeight
     );
 
     const targetVelocity = useMemo(() => {

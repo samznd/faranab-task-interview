@@ -146,9 +146,6 @@ export const useAnimationLoop = (
 export const useLogoLoopDimensions = (
   containerRef: React.RefObject<HTMLDivElement | null>,
   seqRef: React.RefObject<HTMLUListElement | null>,
-  logos: OurPartnerItem[],
-  gap: number,
-  logoHeight: number
 ) => {
   const [seqWidth, setSeqWidth] = useState<number>(0);
   const [copyCount, setCopyCount] = useState<number>(ANIMATION_CONFIG.MIN_COPIES);
