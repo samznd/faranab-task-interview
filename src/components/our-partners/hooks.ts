@@ -13,7 +13,7 @@ export const useResizeObserver = (
       return () => window.removeEventListener('resize', handleResize);
     }
 
-    const observers = elements.map(ref => {
+    const observers = elements.map((ref) => {
       if (!ref.current) return null;
       const observer = new ResizeObserver(callback);
       observer.observe(ref.current);
@@ -23,7 +23,7 @@ export const useResizeObserver = (
     callback();
 
     return () => {
-      observers.forEach(observer => observer?.disconnect());
+      observers.forEach((observer) => observer?.disconnect());
     };
   }, [callback, elements]);
 };
@@ -48,7 +48,7 @@ export const useImageLoader = (
       }
     };
 
-    images.forEach(img => {
+    images.forEach((img) => {
       const htmlImg = img as HTMLImageElement;
       if (htmlImg.complete) {
         handleImageLoad();
@@ -59,7 +59,7 @@ export const useImageLoader = (
     });
 
     return () => {
-      images.forEach(img => {
+      images.forEach((img) => {
         img.removeEventListener('load', handleImageLoad);
         img.removeEventListener('error', handleImageLoad);
       });
@@ -70,7 +70,7 @@ export const useImageLoader = (
 const ANIMATION_CONFIG = {
   SMOOTH_TAU: 0.25,
   MIN_COPIES: 2,
-  COPY_HEADROOM: 2
+  COPY_HEADROOM: 2,
 } as const;
 
 export const useAnimationLoop = (
@@ -95,7 +95,8 @@ export const useAnimationLoop = (
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (seqWidth > 0) {
-      offsetRef.current = ((offsetRef.current % seqWidth) + seqWidth) % seqWidth;
+      offsetRef.current =
+        ((offsetRef.current % seqWidth) + seqWidth) % seqWidth;
       track.style.transform = `translate3d(${-offsetRef.current}px, 0, 0)`;
     }
 
@@ -111,12 +112,14 @@ export const useAnimationLoop = (
         lastTimestampRef.current = timestamp;
       }
 
-      const deltaTime = Math.max(0, timestamp - lastTimestampRef.current) / 1000;
+      const deltaTime =
+        Math.max(0, timestamp - lastTimestampRef.current) / 1000;
       lastTimestampRef.current = timestamp;
 
       const target = pauseOnHover && isHovered ? 0 : targetVelocity;
 
-      const easingFactor = 1 - Math.exp(-deltaTime / ANIMATION_CONFIG.SMOOTH_TAU);
+      const easingFactor =
+        1 - Math.exp(-deltaTime / ANIMATION_CONFIG.SMOOTH_TAU);
       velocityRef.current += (target - velocityRef.current) * easingFactor;
 
       if (seqWidth > 0) {
@@ -145,10 +148,12 @@ export const useAnimationLoop = (
 
 export const useLogoLoopDimensions = (
   containerRef: React.RefObject<HTMLDivElement | null>,
-  seqRef: React.RefObject<HTMLUListElement | null>,
+  seqRef: React.RefObject<HTMLUListElement | null>
 ) => {
   const [seqWidth, setSeqWidth] = useState<number>(0);
-  const [copyCount, setCopyCount] = useState<number>(ANIMATION_CONFIG.MIN_COPIES);
+  const [copyCount, setCopyCount] = useState<number>(
+    ANIMATION_CONFIG.MIN_COPIES
+  );
 
   const updateDimensions = useCallback(() => {
     const containerWidth = containerRef.current?.clientWidth ?? 0;
@@ -156,7 +161,9 @@ export const useLogoLoopDimensions = (
 
     if (sequenceWidth > 0) {
       setSeqWidth(Math.ceil(sequenceWidth));
-      const copiesNeeded = Math.ceil(containerWidth / sequenceWidth) + ANIMATION_CONFIG.COPY_HEADROOM;
+      const copiesNeeded =
+        Math.ceil(containerWidth / sequenceWidth) +
+        ANIMATION_CONFIG.COPY_HEADROOM;
       setCopyCount(Math.max(ANIMATION_CONFIG.MIN_COPIES, copiesNeeded));
     }
   }, [containerRef, seqRef]);
@@ -184,21 +191,3 @@ export type OurPartnerItem =
       width?: number;
       height?: number;
     };
-
-type NodeOurPartnerItem = {
-  node: React.ReactNode;
-  href?: string;
-  title?: string;
-  ariaLabel?: string;
-};
-
-type ImageOurPartnerItem = {
-  src: string;
-  alt?: string;
-  href?: string;
-  title?: string;
-  srcSet?: string;
-  sizes?: string;
-  width?: number;
-  height?: number;
-};
