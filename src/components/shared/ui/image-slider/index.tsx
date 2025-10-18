@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect, ReactNode } from 'react';
 import { useLocale } from 'next-intl';
 import Image from 'next/image';
-import { SwiperPagination } from '../swiper/pagination';
+import { Pagination } from '@/components/shared/ui/pagination';
 
 interface ImageSliderProps {
   images: string[];
@@ -181,7 +181,7 @@ export const ImageSlider = ({
   // };
 
   return (
-    <div className={`relative w-full h-full overflow-hidden ${className}`}>
+    <div className={`relative w-full h-full overflow-hidden  rounded-3xl ${className}`}>
       {/* Main slider container */}
       <div
         ref={sliderRef}
@@ -193,7 +193,7 @@ export const ImageSlider = ({
         onTouchStart={handleTouchStart}
         onTouchMove={handleTouchMove}
         onTouchEnd={handleTouchEnd}
-        style={{ 
+        style={{
           userSelect: 'none',
           aspectRatio: '16/9', // Default aspect ratio if no height is provided
         }}
@@ -202,13 +202,17 @@ export const ImageSlider = ({
         <div
           className='flex transition-transform duration-300 ease-out h-full'
           style={{
-            transform: isRTL 
-              ? `translateX(${currentIndex * 100}%) translateX(${-dragOffset}px)`
-              : `translateX(-${currentIndex * 100}%) translateX(${dragOffset}px)`,
+            transform: isRTL
+              ? `translateX(${
+                  currentIndex * 100
+                }%) translateX(${-dragOffset}px)`
+              : `translateX(-${
+                  currentIndex * 100
+                }%) translateX(${dragOffset}px)`,
           }}
         >
           {images.map((image, index) => (
-            <div key={index} className='w-full flex-shrink-0 relative h-full'>
+            <div key={index} className='w-full flex-shrink-0 relative h-full overflow-hidden'>
               {imageErrors.has(index) ? (
                 <div className='w-full h-full bg-gray-200 dark:bg-gray-700 rounded-lg flex items-center justify-center'>
                   <span className='text-gray-500 dark:text-gray-400 text-sm'>
@@ -221,32 +225,32 @@ export const ImageSlider = ({
                     src={image}
                     alt={`${alt} ${index + 1}`}
                     fill
-                    className='object-cover rounded-lg'
+                    className='object-cover '
                     draggable={false}
                     loading={index === 0 ? 'eager' : 'lazy'}
                     priority={index === 0}
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    sizes='(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw'
                     style={{
                       objectFit: 'cover',
                       objectPosition: 'center',
                     }}
                     onLoad={() => {
-                      setImageLoading(prev => {
+                      setImageLoading((prev) => {
                         const newSet = new Set(prev);
                         newSet.delete(index);
                         return newSet;
                       });
                     }}
                     onError={() => {
-                      setImageErrors(prev => new Set(prev).add(index));
-                      setImageLoading(prev => {
+                      setImageErrors((prev) => new Set(prev).add(index));
+                      setImageLoading((prev) => {
                         const newSet = new Set(prev);
                         newSet.delete(index);
                         return newSet;
                       });
                     }}
                     onLoadStart={() => {
-                      setImageLoading(prev => new Set(prev).add(index));
+                      setImageLoading((prev) => new Set(prev).add(index));
                     }}
                   />
                   {imageLoading.has(index) && (
@@ -256,73 +260,27 @@ export const ImageSlider = ({
                   )}
                 </>
               )}
-              {children && <div className='absolute inset-0 z-10 flex flex-col items-center justify-center'>{children}</div>}
+              {children && (
+                <div className='absolute inset-0 z-10 flex flex-col items-center justify-center'>
+                  {children}
+                </div>
+              )}
             </div>
           ))}
         </div>
-
-        {/* Navigation arrows - Desktop only */}
-        {/* <div className='hidden lg:block'>
-          {currentIndex > 0 && (
-            <button
-              onClick={prevSlide}
-              className='absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/50 hover:bg-black/70 text-white rounded-full flex items-center justify-center transition-colors duration-200 z-10'
-              aria-label='Previous image'
-            >
-              <svg
-                width='20'
-                height='20'
-                viewBox='0 0 24 24'
-                fill='none'
-                stroke='currentColor'
-                strokeWidth='2'
-                strokeLinecap='round'
-                strokeLinejoin='round'
-              >
-                <polyline points='15,18 9,12 15,6'></polyline>
-              </svg>
-            </button>
-          )}
-
-          {currentIndex < images.length - 1 && (
-            <button
-              onClick={nextSlide}
-              className='absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/50 hover:bg-black/70 text-white rounded-full flex items-center justify-center transition-colors duration-200 z-10'
-              aria-label='Next image'
-            >
-              <svg
-                width='20'
-                height='20'
-                viewBox='0 0 24 24'
-                fill='none'
-                stroke='currentColor'
-                strokeWidth='2'
-                strokeLinecap='round'
-                strokeLinejoin='round'
-              >
-                <polyline points='9,18 15,12 9,6'></polyline>
-              </svg>
-            </button>
-          )}
-        </div> */}
       </div>
 
       {showPagination && images.length > 1 && (
-        <div className={`absolute bottom-10 flex items-center gap-2 z-10 ${isRTL ? 'right-10' : 'left-10'}`}>
-          <SwiperPagination
+        <div
+          className={`absolute bottom-10 flex items-center gap-2 z-10 ${
+            isRTL ? 'right-10' : 'left-10'
+          }`}
+        >
+          <Pagination
             totalSlides={images.length}
             slidesPerView={1}
             currentIndex={currentIndex}
             onChangePage={(page) => goToSlide(page)}
-            noViewAll={true}
-            disableColor={{
-              bg: 'bg-white/50',
-            }}
-            activeColor={{
-              border: 'border-white',
-              bg: 'bg-white',
-              text: 'text-white',
-            }}
           />
         </div>
       )}

@@ -150,10 +150,13 @@ export const FullscreenMenu = ({ isOpen, onClose }: FullscreenMenuProps) => {
       {/* Menu */}
       <div
         ref={menuRef}
-        className={cn('menu fixed inset-0 bg-white z-50 flex flex-col w-full h-full overflow-y-auto duration-500 ease-in-out', {
-          'translate-x-0': isOpen,
-          '-translate-x-full': !isOpen,
-        })}
+        className={cn(
+          'menu fixed inset-0 bg-white z-50 flex flex-col w-full h-full overflow-y-auto duration-500 ease-in-out',
+          {
+            'translate-x-0': isOpen,
+            '-translate-x-full': !isOpen,
+          }
+        )}
       >
         {/* Header */}
         <div className='flex justify-between items-center px-4 sm:px-6 lg:px-11 py-6 sm:py-8'>
@@ -188,13 +191,15 @@ export const FullscreenMenu = ({ isOpen, onClose }: FullscreenMenuProps) => {
                 <span
                   key={project.id}
                   className={cn(
-                    'text-4xl sm:text-5xl font-medium leading-tight relative flex items-center gap-6 cursor-pointer',
+                    'text-4xl sm:text-5xl font-medium leading-tight relative flex flex-col cursor-pointer',
                     selectedProject === project.id && '!text-secondary'
                   )}
                   onClick={() => handleProjectClick(project.id)}
                 >
                   {project.title}
-                  {selectedProject === project.id && <ArrowTopRight />}
+                  {selectedProject === project.id && (
+                    <ArrowTopRight className='absolute top-1/2 -translate-y-1/2 -right-10' />
+                  )}
                 </span>
               ))}
             </div>
@@ -203,7 +208,7 @@ export const FullscreenMenu = ({ isOpen, onClose }: FullscreenMenuProps) => {
             <nav className=' flex flex-col lg:flex-row gap-10 lg:gap-52'>
               {/* Fago Links */}
               <LinksSection
-                title="Fago"
+                title='Fago'
                 titleClassName='mt-2'
                 links={menuItems.fago}
                 onLinkClick={onClose}
@@ -211,7 +216,7 @@ export const FullscreenMenu = ({ isOpen, onClose }: FullscreenMenuProps) => {
 
               {/* Useful Links */}
               <LinksSection
-                title="Useful Links"
+                title='Useful Links'
                 links={menuItems.usefulLinks}
                 onLinkClick={onClose}
               />
