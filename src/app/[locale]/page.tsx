@@ -15,7 +15,7 @@ export default function HomePage() {
       <div className='px-5 space-y-32'>
         <HeroSection />
         <Intro />
-        <OurPartners logos={ourPartners} />
+        <OurPartners logos={ourPartners} fadeOut={true} />
         <FaqSection />
       </div>
     </div>

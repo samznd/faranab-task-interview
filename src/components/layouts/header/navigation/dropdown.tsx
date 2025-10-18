@@ -5,6 +5,7 @@ import { cn } from '@/shared/lib/utils';
 import { Link, usePathname } from '@/i18n/navigation';
 
 interface IDropdownProps {
+  id: string;
   item: INavigationMenuItem;
   t: (key: string) => string;
   isActive: boolean;
@@ -14,6 +15,7 @@ interface IDropdownProps {
 }
 
 export const Dropdown = ({
+  id,
   item,
   t,
   isActive,
@@ -44,6 +46,7 @@ export const Dropdown = ({
     return (
       <Link
         href={item.link}
+        id={id}
         className={cn(
           'relative text-sm font-medium hover:bg-secondary transition-colors duration-300 hover:text-white px-4 py-2 rounded-[10px] cursor-pointer',
           pathname === item.link ? 'bg-secondary text-white' : 'bg-anti-flash'
@@ -57,6 +60,7 @@ export const Dropdown = ({
   return (
     <div className='relative' ref={dropdownRef}>
       <button
+        id={id}
         className='relative flex items-center gap-2 text-base font-medium bg-anti-flash hover:bg-secondary px-4 py-3'
         onClick={() => onToggle(item.id)}
         onMouseEnter={() => onEnter(item.id)}
