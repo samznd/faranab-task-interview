@@ -1,9 +1,11 @@
 export { default as ArrowRight } from "./ArrowRight";
 export { default as ArrowTopRight } from "./ArrowTopRight";
+export { default as BlueMarker } from "./BlueMarker";
 export { default as CompanyLogo } from "./CompanyLogo";
 export { default as Cross } from "./Cross";
 export { default as Earth } from "./Earth";
 export { default as Facebook } from "./Facebook";
+export { default as GrayMarker } from "./GrayMarker";
 export { default as Hamburger } from "./Hamburger";
 export { default as Instagram } from "./Instagram";
 export { default as Linkedin } from "./Linkedin";
