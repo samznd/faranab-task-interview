@@ -22,7 +22,7 @@ export const HeroSection = () => {
             textAlign='left'
           />
         <Button variant='secondary'>Discover More</Button>
-        <p className='text-base font-light !text-dark-gray max-w-3xl mt-6'>
+        <p className='text-base font-light text-dark-gray max-w-3xl mt-6'>
           This refreshed content emphasizes speed, reliability, and global
           access for buyers — perfect for showcasing your platform’s strengths
           in fast property acquisition.

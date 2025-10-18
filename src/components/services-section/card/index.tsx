@@ -68,7 +68,7 @@ export function ServiceCard({ service, isActive, onClick }: ServiceCardProps) {
               <h3 className='text-lg  text-primary mb-6 sequel-sans-roman-head'>
                 {service.content.subtitle}
               </h3>
-              <p className='text-sm !text-dark-gray mb-10 leading-relaxed pr-9'>
+              <p className='text-sm text-dark-gray mb-10 leading-relaxed pr-9'>
                 {service.content.description}
               </p>
               <Button>

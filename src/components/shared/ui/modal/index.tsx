@@ -83,7 +83,7 @@ export const Modal = ({
       >
         {/* Header */}
         <div className='flex ltr:flex-row-reverse items-center justify-between p-4 border-b border-light-gray dark:border-dark-gray'>
-          <h2 className='text-base font-medium  flex-1 text-center dark:!text-white'>
+          <h2 className='text-base font-medium  flex-1 text-center dark:text-white'>
             {title}
           </h2>
           {showCloseButton && (
@@ -101,7 +101,7 @@ export const Modal = ({
         {/* Content */}
         <div className='p-6 overflow-y-auto max-h-[60vh]'>
           {description && (
-            <p className='text-gray-title text-sm leading-relaxed mb-6 dark:!text-white'>
+            <p className='text-gray-title text-sm leading-relaxed mb-6 dark:text-white'>
               {description}
             </p>
           )}

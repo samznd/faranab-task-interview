@@ -30,7 +30,7 @@ export function FaqSection() {
           <h1 className="text-4xl font-normal md:text-6xl md:max-w-xl">
             Frequently asked questions
           </h1>
-          <p className="text-base !text-dark-gray">
+          <p className="text-base text-dark-gray">
             This refreshed content emphasizes speed, reliability, and global access.
           </p>
         </div>

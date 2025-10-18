@@ -1,24 +1,17 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import Map, { Marker, Popup } from 'react-map-gl';
 import { Button } from '@/components/shared/ui/button';
 import { contactData } from '@/constants/contact';
 import 'mapbox-gl/dist/mapbox-gl.css';
-import { BlueMarker, Messages } from '../icons';
+import { BlueMarker, GrayMarker, Messages } from '../icons';
 
 // Set your Mapbox ac || 'pk.eyJ1IjoiZXhhbXBsZSIsImEiOiJjbGV4YW1wbGUifQ.example';
 
 export function ContactSection() {
-  const [activeOffice, setActiveOffice] = useState(contactData.offices[0]);
-  const [selectedOffice, setSelectedOffice] = useState<string | null>(activeOffice.id);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const mapRef = useRef<any>(null);
-
-  const handleOfficeClick = (office: (typeof contactData.offices)[0]) => {
-    setActiveOffice(office);
-    setSelectedOffice(office.id);
-  };
 
   // Handle map resize on window resize
   useEffect(() => {
@@ -38,13 +31,13 @@ export function ContactSection() {
         {/* Left Column - Contact Information */}
         <div className='bg-anti-flash p-8 rounded-3xl lg:col-span-5'>
           <div className='mb-8'>
-            <span className='text-xs font-medium !text-dark-gray tracking-wider'>
+            <span className='text-xs font-medium text-dark-gray tracking-wider'>
               Get in touch
             </span>
             <h2 className='text-4xl lg:text-6xl leading-tight mt-4'>
               Contacts
             </h2>
-            <p className='text-base !text-dark-gray mt-6 max-w-xs pr-6'>
+            <p className='text-base text-dark-gray mt-6 max-w-xs pr-6'>
               This refreshed content emphasizes speed, reliability, and global
             </p>
           </div>
@@ -60,12 +53,11 @@ export function ContactSection() {
               <div
                 key={office.id}
                 className='cursor-pointer transition-all duration-300'
-                onClick={() => handleOfficeClick(office)}
               >
-                <span className='text-xs font-medium !text-dark-gray tracking-wider uppercase'>
+                <span className='text-xs font-medium text-dark-gray tracking-wider uppercase'>
                   {office.name}
                 </span>
-                <p className='text-4xl !text-primary mt-2 font-medium max-w-md'>
+                <p className='text-4xl text-primary mt-2 font-medium max-w-md'>
                   {office.address}
                 </p>
               </div>
@@ -76,13 +68,12 @@ export function ContactSection() {
         {/* Right Column - Map */}
         <div className='relative rounded-3xl overflow-hidden lg:col-span-7 h-full w-full'>
           <Map
-            key={activeOffice.id}
             ref={mapRef}
             mapboxAccessToken={process.env.NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN}
             initialViewState={{
-              longitude: activeOffice.coordinates[0],
-              latitude: activeOffice.coordinates[1],
-              zoom: 10,
+              longitude: contactData.offices[0].coordinates[0],
+              latitude: contactData.offices[0].coordinates[1],
+              zoom: 9,
             }}
             style={{ width: '100%', height: '100%', minHeight: '400px' }}
             mapStyle='mapbox://styles/mapbox/dark-v11'
@@ -94,44 +85,30 @@ export function ContactSection() {
             }}
           >
             {contactData.offices.map((office) => (
-              <Marker
-                key={office.id}
-                longitude={office.coordinates[0]}
-                latitude={office.coordinates[1]}
-              >
-                <BlueMarker onClick={() => handleOfficeClick(office)} />
-              </Marker>
-            ))}
+              <>
+                <Marker
+                  key={office.id}
+                  longitude={office.coordinates[0]}
+                  latitude={office.coordinates[1]}
+                >
+                  {office.isMain ? <BlueMarker /> : <GrayMarker />}
+                </Marker>
 
-            {selectedOffice && (
-              <Popup
-                longitude={
-                  contactData.offices.find((o) => o.id === selectedOffice)
-                    ?.coordinates[0] || 0
-                }
-                latitude={
-                  contactData.offices.find((o) => o.id === selectedOffice)
-                    ?.coordinates[1] || 0
-                }
-                closeButton={false}
-                closeOnClick={false}
-                closeOnMove={false}
-              >
-                <div className='p-2'>
-                  <strong>
-                    {
-                      contactData.offices.find((o) => o.id === selectedOffice)
-                        ?.name
-                    }
-                  </strong>
-                  <br />
-                  {
-                    contactData.offices.find((o) => o.id === selectedOffice)
-                      ?.address
-                  }
-                </div>
-              </Popup>
-            )}
+                <Popup
+                  longitude={office.coordinates[0]}
+                  latitude={office.coordinates[1]}
+                  closeButton={false}
+                  closeOnClick={false}
+                  closeOnMove={false}
+                >
+                  <div className='p-2'>
+                    <strong>{office.name}</strong>
+                    <br />
+                    {office.address}
+                  </div>
+                </Popup>
+              </>
+            ))}
           </Map>
         </div>
       </div>
@@ -146,7 +123,7 @@ export function ContactSection() {
               Want to work with Fago Team?
             </p>
             <p className='sequel-sans-roman-head text-4xl'>
-            Contact with Us for your Next Project.
+              Contact with Us for your Next Project.
             </p>
           </div>
         </div>

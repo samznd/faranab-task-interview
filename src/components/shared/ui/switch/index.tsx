@@ -31,7 +31,7 @@ export const Switch = ({
       {label ? (
         <div className={clsx('flex justify-between rtl:flex-row-reverse items-center col-span-2 gap-3 pt-4', labelClassName)}>
           {typeof label === 'string' ? (
-            <p className=' dark:!text-white text-gray-title cursor-pointer'>
+            <p className=' dark:text-white text-gray-title cursor-pointer'>
               {label}
             </p>
           ) : (

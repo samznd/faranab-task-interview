@@ -1,6 +1,7 @@
 export { default as ArrowRight } from "./ArrowRight";
 export { default as ArrowTopRight } from "./ArrowTopRight";
 export { default as BlueMarker } from "./BlueMarker";
+export { default as ChevronDown } from "./ChevronDown";
 export { default as CompanyLogo } from "./CompanyLogo";
 export { default as Cross } from "./Cross";
 export { default as Earth } from "./Earth";

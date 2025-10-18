@@ -209,7 +209,7 @@ export const CustomSelect = ({
                         />
                       </div>
                     )}
-                    <span className="text-sm dark:text-white !text-primary">
+                    <span className="text-sm dark:text-white text-primary">
                       {renderOption ? renderOption(opt, isSelected) : opt.label}
                     </span>
                   </div>

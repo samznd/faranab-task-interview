@@ -78,10 +78,10 @@ export function Footer() {
             {/* CTA Section */}
             <div className='flex flex-col gap-8 sm:gap-10'>
               <div className='space-y-6 sm:space-y-8'>
-                <h2 className='text-2xl sm:text-3xl lg:text-[32px] font-normal leading-[110%] max-w-xs !text-white'>
+                <h2 className='text-2xl sm:text-3xl lg:text-[32px] font-normal leading-[110%] max-w-xs text-white'>
                   Contact with Us for your Next Project.
                 </h2>
-                <p className='text-sm !text-dark-gray leading-[140%] max-w-3xs'>
+                <p className='text-sm text-dark-gray leading-[140%] max-w-3xs'>
                   extensive experience managing complex, multi-phase
                   construction.
                 </p>
@@ -167,7 +167,7 @@ export function Footer() {
 
         {/* Bottom Section */}
         <div className='flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 pt-8'>
-          <p className='text-sm sm:text-base !text-white'>© Copyright 2025. Fago Web.</p>
+          <p className='text-sm sm:text-base text-white'>© Copyright 2025. Fago Web.</p>
 
           <div className='flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 lg:gap-8 text-sm'>
             <a

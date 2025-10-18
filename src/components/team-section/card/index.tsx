@@ -36,7 +36,7 @@ export function TeamCard({ team }: TeamCardProps) {
           <div className='absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors duration-300' />
         </div>
         <div className='mt-4 max-w-4xl'>
-          <span className='text-sm !text-dark-gray mb-2 leading-relaxed'>
+          <span className='text-sm text-dark-gray mb-2 leading-relaxed'>
             {team.position}
           </span>
           <h3 className='text-lg sequel-sans-roman-head'>{team.name}</h3>

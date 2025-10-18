@@ -64,7 +64,7 @@ export function ServicesSection() {
       <div className='max-w-7xl mx-auto px-5'>
         {/* Header */}
         <div className='mb-12'>
-          <span className='text-xs font-medium !text-dark-gray tracking-wider uppercase'>
+          <span className='text-xs font-medium text-dark-gray tracking-wider uppercase'>
             FAGO
           </span>
           <h2 className='text-4xl lg:text-6xl font-bold leading-tight mt-4'>

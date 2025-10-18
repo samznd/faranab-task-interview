@@ -192,7 +192,7 @@ export const FullscreenMenu = ({ isOpen, onClose }: FullscreenMenuProps) => {
                   key={project.id}
                   className={cn(
                     'text-4xl sm:text-5xl font-medium leading-tight relative flex flex-col cursor-pointer',
-                    selectedProject === project.id && '!text-secondary'
+                    selectedProject === project.id && 'text-secondary'
                   )}
                   onClick={() => handleProjectClick(project.id)}
                 >

@@ -25,7 +25,7 @@ export const LinksSection = ({
 }: LinksSectionProps) => {
   return (
     <div className={`space-y-4 sm:space-y-6 ${className}`}>
-      <h3 className={`text-sm !text-dark-gray font-medium mb-5 ${titleClassName}`}>
+      <h3 className={`text-sm text-dark-gray font-medium mb-5 ${titleClassName}`}>
         {title}
       </h3>
       <div className='space-y-3 sm:space-y-4'>

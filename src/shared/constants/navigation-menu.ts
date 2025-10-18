@@ -19,7 +19,7 @@ export const navigationMenuItems: INavigationMenuItem[] = [
   {
     id: 3,
     title: 'Guide',
-    link: '/guide',
+    link: '/guide-lab',
   },
   {
     id: 4,

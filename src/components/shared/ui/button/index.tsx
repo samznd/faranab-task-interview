@@ -13,8 +13,8 @@ type IButton = React.ButtonHTMLAttributes<HTMLButtonElement> & {
 const baseStyles =
   'py-3 pl-4 pr-2.5 h-12 rounded-[10px] text-base font-medium transition focus:outline-none flex items-center gap-6 justify-center cursor-pointer disabled:opacity-50 disabled:cursor-default disabled:bg-gray-title';
 const variants = {
-  primary: 'bg-primary hover:bg-primary/90 !text-white',
-  secondary: 'bg-secondary hover:bg-secondary/90 !text-white',
+  primary: 'bg-primary hover:bg-primary/90 text-white',
+  secondary: 'bg-secondary hover:bg-secondary/90 text-white',
   light: 'border bg-white border-primary ',
 };
 export type VariantButton = keyof typeof variants;

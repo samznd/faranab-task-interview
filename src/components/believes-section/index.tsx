@@ -63,7 +63,7 @@ export function BelievesSection() {
   return (
     <section className='py-20 w-full'>
       <div className='max-w-7xl mx-auto'>
-        <span className='text-xs font-medium !text-dark-gray tracking-wider uppercase'>
+        <span className='text-xs font-medium text-dark-gray tracking-wider uppercase'>
           FAGO
         </span>
         <h2 className='text-4xl lg:text-6xl font-bold  leading-tight mt-4'>
