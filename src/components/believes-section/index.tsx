@@ -60,7 +60,6 @@ export function BelievesSection() {
     // if (beliefId === activeBelief) return
     setActiveBelief(beliefId);
   };
-  console.log(currentContent);
   return (
     <section className='py-20 w-full'>
       <div className='max-w-7xl mx-auto'>

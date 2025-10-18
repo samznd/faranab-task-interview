@@ -5,6 +5,7 @@ import { OurPartners } from '@/components/our-partners';
 import { ServicesSection } from '@/components/services-section';
 import { BelievesSection } from '@/components/believes-section';
 import { TeamSection } from '@/components/team-section';
+import { ContactSection } from '@/components/contact-section';
 import { FaqSection } from '@/components/faq';
 import { Footer } from '@/components/layouts/footer';
 
@@ -23,6 +24,7 @@ export default function HomePage() {
         <BelievesSection />
         <TeamSection />
         <FaqSection />
+        <ContactSection />
       </div>
     </div>
     <Footer />

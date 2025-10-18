@@ -10,18 +10,6 @@ import { Button } from '../shared/ui/button';
 
 export function TeamSection() {
   const swiperRef = useRef<SwiperRef>(null);
-
-  const handlePrev = () => {
-    if (swiperRef.current) {
-      swiperRef.current.swiper.slidePrev();
-    }
-  };
-
-  const handleNext = () => {
-    if (swiperRef.current) {
-      swiperRef.current.swiper.slideNext();
-    }
-  };
   return (
     <section className='py-20 w-full'>
       <div className='max-w-7xl mx-auto px-5'>
@@ -39,8 +27,6 @@ export function TeamSection() {
               best possible service to our clients.
             </p>
             <NavigationSlider
-              handlePrev={handlePrev}
-              handleNext={handleNext}
               prevClassName='swiper-team-button-prev'
               nextClassName='swiper-team-button-next'
             />
