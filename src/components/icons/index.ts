@@ -1,5 +1,7 @@
 export { default as ArrowRight } from "./ArrowRight";
+export { default as ArrowTopRight } from "./ArrowTopRight";
 export { default as CompanyLogo } from "./CompanyLogo";
+export { default as Cross } from "./Cross";
 export { default as Earth } from "./Earth";
 export { default as Facebook } from "./Facebook";
 export { default as Hamburger } from "./Hamburger";

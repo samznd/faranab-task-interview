@@ -43,12 +43,12 @@ export function FaqItemRow({ item, number, isActive, onToggle }: Props) {
   return (
     <div
       className={cn(
-        "border-b border-[#DEDEDE] transition-opacity",
+        "border-b border-[#DEDEDE] transition-opacity ",
         isActive ? "opacity-100" : "opacity-70"
       )}
     >
-      <div className="flex gap-6 py-6">
-        <span className="w-10 text-sm font-medium leading-[44px] text-[#212025]">
+      <div className="flex gap-6 py-6 cursor-pointer">
+        <span className="w-10 text-sm font-medium leading-[44px]">
           {number}
         </span>
         <div className="flex-1">
@@ -58,21 +58,21 @@ export function FaqItemRow({ item, number, isActive, onToggle }: Props) {
             onClick={onToggle}
             aria-expanded={isActive}
             aria-controls={contentId}
-            className="flex w-full items-start justify-between gap-4 text-left"
+            className="flex w-full items-start justify-between gap-4 text-left cursor-pointer"
           >
             <span
               className={cn(
                 "text-2xl font-normal leading-[0.85] transition-colors",
-                isActive ? "text-[#212025]" : "text-[#909090]"
+                !isActive && "text-dark-gray"
               )}
             >
               {item.question}
             </span>
             <span className="mt-1 flex h-8 w-8 items-center justify-center">
               {isActive ? (
-                <Minus className="h-6 w-6 text-[#212025]" />
+                <Minus className="h-6 w-6" />
               ) : (
-                <Plus className="h-6 w-6 text-[#909090]" />
+                <Plus className="h-6 w-6" />
               )}
             </span>
           </button>
@@ -88,7 +88,7 @@ export function FaqItemRow({ item, number, isActive, onToggle }: Props) {
           >
             <p
               ref={contentRef}
-              className="max-w-3xl text-base leading-relaxed text-[#212025]"
+              className="max-w-3xl text-base leading-relaxed"
             >
               {item.answer}
             </p>
