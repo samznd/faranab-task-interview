@@ -7,9 +7,6 @@ import { servicesData } from '@/constants/services';
 import { NavigationSlider } from '../navigation-slider';
 import { ServiceCard } from './card';
 
-import 'swiper/css';
-import 'swiper/css/navigation';
-
 export function ServicesSection() {
   const swiperRef = useRef<SwiperRef>(null);
   const [activeService, setActiveService] = useState('design');

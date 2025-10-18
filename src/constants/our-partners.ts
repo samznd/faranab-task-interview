@@ -1,4 +1,4 @@
-export const ourPartners = [{
+export const ourPartnersData = [{
     src: '/images/ramp.png',
     alt: 'Logo',
     href: 'https://www.google.com',
