@@ -51,7 +51,7 @@ export const Button = ({
             <ArrowRight
               className={cn(
                 'rtl:rotate-180 w-4 h-4',
-                variant === 'primary' || variant === 'secondary' && '[&>path]:stroke-white',
+                (variant === 'primary' || variant === 'secondary') && '[&>path]:stroke-white',
                 classNameIcon
               )}
             />

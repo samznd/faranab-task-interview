@@ -73,6 +73,14 @@
 }
 
 @font-face {
+  font-family: 'Sequel-Sans-Roman-Head';
+  src: url('/fonts/sequel-sans/sequel-sans-roman-head.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'Roboto-Regular';
   src: url('/fonts/roboto/roboto-regular.ttf') format('truetype');
   font-weight: 400;
@@ -120,7 +128,9 @@
 .roboto-bold {
   font-family: 'Roboto-Bold', sans-serif !important;
 }
-
+.sequel-sans-roman-head {
+  font-family: 'Sequel-Sans-Roman-Head', sans-serif !important;
+}
 body {
   font-family: 'Sequel Sans', sans-serif;
 }

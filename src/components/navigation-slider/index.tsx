@@ -1,0 +1,37 @@
+import { cn } from '@/shared/lib/utils';
+import { ArrowRight } from '../icons';
+
+export const NavigationSlider = ({
+  handlePrev,
+  handleNext,
+  disabledPrev,
+  disabledNext,
+}: {
+  handlePrev: () => void;
+  handleNext: () => void;
+  disabledPrev: boolean;
+  disabledNext: boolean;
+}) => {
+  return (
+    <div className='flex items-center gap-3'>
+      <button
+        className={cn(
+          'w-10 h-10 rounded-xl border-light-gray border flex items-center justify-center',
+          disabledPrev ? 'opacity-50 cursor-not-allowed' : ''
+        )}
+        onClick={handlePrev}
+      >
+        <ArrowRight className='!w-4 !h-4 rotate-180' />
+      </button>
+      <button
+        className={cn(
+          'w-10 h-10 rounded-xl border-light-gray border flex items-center justify-center',
+          disabledNext ? 'opacity-50 cursor-not-allowed' : ''
+        )}
+        onClick={handleNext}
+      >
+        <ArrowRight className='!w-4 !h-4' />
+      </button>
+    </div>
+  );
+};
