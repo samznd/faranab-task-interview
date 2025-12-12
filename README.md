@@ -1,36 +1,111 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Product Management Panel
+
+A modern web application for managing products built with Next.js 14, React 18, TypeScript, React Query, Zustand, and Tailwind CSS.
+
+## Features
+
+- ✅ Product listing with search, multiple category filters, and sorting
+- ✅ Responsive filter sidebar with smooth animations
+- ✅ Add, edit, and delete products
+- ✅ State persistence with localStorage
+- ✅ URL-based filtering and sorting
+- ✅ Mobile-first responsive design
+- ✅ Server-side rendering with Next.js App Router
+
+## Tech Stack
+
+- **Next.js 14** - React framework with App Router
+- **React 18** - UI library
+- **TypeScript** - Type safety
+- **React Query** - Server state management
+- **Zustand** - Local state management with persistence
+- **Tailwind CSS 4** - Utility-first CSS framework
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18 or higher
+- npm or pnpm
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The application will be available at [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/                    # Next.js App Router pages
+├── components/             # React components
+│   ├── pages/             # Page content components
+│   ├── products/          # Product-related components
+│   └── shared/            # Reusable shared components
+├── hooks/                 # Custom React hooks
+├── store/                 # Zustand stores
+├── providers/             # React providers
+└── types/                 # TypeScript types
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Key Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Product Listing
+- Real-time search with debouncing
+- Multiple category selection with checkboxes
+- Advanced sorting options
+- Responsive filter sidebar (mobile slide-in, desktop always visible)
+- URL query parameter synchronization
 
-## Deploy on Vercel
+### Product Management
+- Add new products with validation
+- Edit existing products
+- Delete products with confirmation
+- Image preview and validation
+- Toast notifications for user feedback
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### State Management
+- **React Query**: Server state and API data fetching
+- **Zustand**: Local state with localStorage persistence
+- URL-based filter state for shareable links
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Architecture
+
+- **Server Components**: Default rendering for better performance
+- **Client Components**: Interactive features and state management
+- **Custom Hooks**: Business logic separation
+- **Type Safety**: Full TypeScript coverage
+
+## URL Query Parameters
+
+Filters and sort options are synced with URL:
+- `?search=query` - Search query
+- `?categories=electronics,clothing` - Multiple categories
+- `?sort=price-asc` - Sort option
+
+## Development Notes
+
+- Products fetched from [FakeStoreAPI](https://fakestoreapi.com/)
+- Local products take precedence over API products
+- State persists across page refreshes
+- Pure Tailwind CSS components (no external UI libraries)
+
+## License
+
+This project is created for technical evaluation purposes.
